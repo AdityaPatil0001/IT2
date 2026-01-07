@@ -1,0 +1,240 @@
+Aldgate,Liverpool Street,Circle,3
+Aldgate,Liverpool Street,Metropolitan,3
+Aldgate,Tower Hill,Circle,3
+Aldgate East,Liverpool Street,District,3
+Aldgate East,Liverpool Street,Hammersmith & City,3
+Aldgate East,Tower Hill,District,3
+Aldgate East,Tower Hill,Hammersmith & City,3
+Angel,King's Cross St Pancras,Northern,2
+Angel,Old Street,Northern,3
+Baker Street,Bond Street,Jubilee,2
+Baker Street,Edgware Road,Circle,3
+Baker Street,Edgware Road,Hammersmith & City,3
+Baker Street,Great Portland Street,Circle,2
+Baker Street,Great Portland Street,Hammersmith & City,2
+Baker Street,Great Portland Street,Metropolitan,2
+Baker Street,Marylebone,Bakerloo,2
+Baker Street,Regent's Park,Bakerloo,2
+Bank,Liverpool Street,Central,2
+Bank,London Bridge,Northern,2
+Bank,Moorgate,Northern,2
+Bank,St Paul's,Central,2
+Barbican,Farringdon,Circle,2
+Barbican,Farringdon,Hammersmith & City,2
+Barbican,Farringdon,Metropolitan,2
+Barbican,Moorgate,Circle,2
+Barbican,Moorgate,Hammersmith & City,2
+Barbican,Moorgate,Metropolitan,2
+Bayswater,Paddington,Circle,2
+Bayswater,Paddington,District,2
+Blackfriars,Mansion House,Circle,2
+Blackfriars,Mansion House,District,2
+Blackfriars,Temple,Circle,2
+Blackfriars,Temple,District,2
+Bond Street,Baker Street,Jubilee,2
+Bond Street,Green Park,Jubilee,2
+Bond Street,Marble Arch,Central,2
+Bond Street,Oxford Circus,Central,2
+Borough,Elephant & Castle,Northern,2
+Borough,London Bridge,Northern,2
+Cannon Street,Mansion House,Circle,2
+Cannon Street,Mansion House,District,2
+Cannon Street,Monument,Circle,2
+Cannon Street,Monument,District,2
+Chancery Lane,Holborn,Central,2
+Chancery Lane,St Paul's,Central,2
+Charring Cross,Embankment,Bakerloo,1
+Charring Cross,Embankment,Northern,1
+Charring Cross,Leicester Square,Northern,2
+Charring Cross,Piccadilly Circus,Bakerloo,2
+Covent Garden,Holborn,Piccadilly,2
+Covent Garden,Leicester Square,Piccadilly,1
+Earl's Court,Gloucester Road,District,2
+Earl's Court,Gloucester Road,Piccadilly,2
+Earl's Court,High Street Kensington,District,3
+Edgware Road,Baker Street,Circle,3
+Edgware Road,Baker Street,Hammersmith & City,3
+Edgware Road,Marylebone,Bakerloo,2
+Edgware Road,Paddington,Circle,3
+Edgware Road,Paddington,District,3
+Edgware Road,Paddington,Hammersmith & City,3
+Edgware Road,Paddington,Bakerloo,3
+Elephant & Castle,Borough,Northern,2
+Elephant & Castle,Lambeth North,Bakerloo,3
+Embankment,Charring Cross,Bakerloo,1
+Embankment,Charring Cross,Northern,1
+Embankment,Temple,Circle,2
+Embankment,Temple,District,2
+Embankment,Waterloo,Bakerloo,2
+Embankment,Waterloo,Northern,2
+Embankment,Westminster,Circle,2
+Embankment,Westminster,District,2
+Euston,King's Cross St Pancras,Northern,2
+Euston,King's Cross St Pancras,Victoria,2
+Euston,Warren Street,Northern,1
+Euston,Warren Street,Victoria,1
+Euston Square,Great Portland Street,Circle,2
+Euston Square,Great Portland Street,Hammersmith & City,2
+Euston Square,Great Portland Street,Metropolitan,2
+Euston Square,King's Cross St Pancras,Circle,2
+Euston Square,King's Cross St Pancras,Hammersmith & City,2
+Euston Square,King's Cross St Pancras,Metropolitan,2
+Farringdon,Barbican,Circle,2
+Farringdon,Barbican,Hammersmith & City,2
+Farringdon,Barbican,Metropolitan,2
+Farringdon,King's Cross St Pancras,Circle,4
+Farringdon,King's Cross St Pancras,Hammersmith & City,4
+Farringdon,King's Cross St Pancras,Metropolitan,4
+Gloucester Road,Earl's Court,District,2
+Gloucester Road,Earl's Court,Piccadilly,2
+Gloucester Road,High Street Kensington,Circle,3
+Gloucester Road,High Street Kensington,District,3
+Gloucester Road,South Kensington,Circle,2
+Gloucester Road,South Kensington,District,2
+Gloucester Road,South Kensington,Piccadilly,2
+Goodge Street,Tottenham Court Road,Northern,2
+Goodge Street,Warren Street,Northern,2
+Great Portland Street,Baker Street,Circle,2
+Great Portland Street,Baker Street,Hammersmith & City,2
+Great Portland Street,Baker Street,Metropolitan,2
+Great Portland Street,Euston Square,Circle,2
+Great Portland Street,Euston Square,Hammersmith & City,2
+Great Portland Street,Euston Square,Metropolitan,2
+Green Park,Bond Street,Jubilee,2
+Green Park,Hyde Park Corner,Piccadilly,2
+Green Park,Oxford Circus,Victoria,2
+Green Park,Piccadilly Circus,Piccadilly,2
+Green Park,Victoria,Victoria,2
+Green Park,Westminster,Jubilee,2
+High Street Kensington,Earl's Court,District,3
+High Street Kensington,Gloucester Road,Circle,3
+High Street Kensington,Gloucester Road,District,3
+Holborn,Chancery Lane,Central,2
+Holborn,Covent Garden,Piccadilly,2
+Holborn,Russell Square,Piccadilly,2
+Holborn,Tottenham Court Road,Central,2
+Hyde Park Corner,Green Park,Piccadilly,2
+Hyde Park Corner,Knightsbridge,Piccadilly,2
+King's Cross St Pancras,Angel,Northern,2
+King's Cross St Pancras,Euston,Northern,2
+King's Cross St Pancras,Euston,Victoria,2
+King's Cross St Pancras,Euston Square,Circle,2
+King's Cross St Pancras,Euston Square,Hammersmith & City,2
+King's Cross St Pancras,Euston Square,Metropolitan,2
+King's Cross St Pancras,Farringdon,Circle,4
+King's Cross St Pancras,Farringdon,Hammersmith & City,4
+King's Cross St Pancras,Farringdon,Metropolitan,4
+King's Cross St Pancras,Russell Square,Piccadilly,2
+Knightsbridge,Hyde Park Corner,Piccadilly,2
+Knightsbridge,South Kensington,Piccadilly,3
+Lambeth North,Elephant & Castle,Bakerloo,3
+Lambeth North,Waterloo,Bakerloo,2
+Lancaster Gate,Marble Arch,Central,3
+Lancaster Gate,Queensway,Central,2
+Leicester Square,Charring Cross,Northern,2
+Leicester Square,Covent Garden,Piccadilly,1
+Leicester Square,Piccadilly Circus,Piccadilly,1
+Leicester Square,Tottenham Court Road,Northern,2
+Liverpool Street,Aldgate,Circle,3
+Liverpool Street,Aldgate,Metropolitan,3
+Liverpool Street,Aldgate East,District,3
+Liverpool Street,Aldgate East,Hammersmith & City,3
+Liverpool Street,Bank,Central,2
+Liverpool Street,Moorgate,Circle,2
+Liverpool Street,Moorgate,Hammersmith & City,2
+Liverpool Street,Moorgate,Metropolitan,2
+London Bridge,Bank,Northern,2
+London Bridge,Borough,Northern,2
+Mansion House,Blackfriars,Circle,2
+Mansion House,Blackfriars,District,2
+Mansion House,Cannon Street,Circle,2
+Mansion House,Cannon Street,District,2
+Marble Arch,Bond Street,Central,2
+Marble Arch,Lancaster Gate,Central,3
+Marylebone,Baker Street,Bakerloo,2
+Marylebone,Edgware Road,Bakerloo,2
+Monument,Cannon Street,Circle,2
+Monument,Cannon Street,District,2
+Monument,Tower Hill,Circle,2
+Monument,Tower Hill,District,2
+Moorgate,Bank,Northern,2
+Moorgate,Barbican,Circle,2
+Moorgate,Barbican,Hammersmith & City,2
+Moorgate,Barbican,Metropolitan,2
+Moorgate,Liverpool Street,Circle,2
+Moorgate,Liverpool Street,Hammersmith & City,2
+Moorgate,Liverpool Street,Metropolitan,2
+Moorgate,Old Street,Northern,2
+Old Street,Angel,Northern,3
+Old Street,Moorgate,Northern,2
+Oxford Circus,Bond Street,Central,2
+Oxford Circus,Green Park,Victoria,2
+Oxford Circus,Piccadilly Circus,Bakerloo,2
+Oxford Circus,Regent's Park,Bakerloo,2
+Oxford Circus,Tottenham Court Road,Central,1
+Oxford Circus,Warren Street,Victoria,2
+Paddington,Bayswater,Circle,2
+Paddington,Bayswater,District,2
+Paddington,Edgware Road,Circle,3
+Paddington,Edgware Road,District,3
+Paddington,Edgware Road,Hammersmith & City,3
+Paddington,Edgware Road,Bakerloo,3
+Piccadilly Circus,Charring Cross,Bakerloo,2
+Piccadilly Circus,Green Park,Piccadilly,2
+Piccadilly Circus,Leicester Square,Piccadilly,1
+Piccadilly Circus,Oxford Circus,Bakerloo,2
+Pimlico,Victoria,Victoria,2
+Queensway,Lancaster Gate,Central,2
+Regent's Park,Baker Street,Bakerloo,2
+Regent's Park,Oxford Circus,Bakerloo,2
+Russell Square,Holborn,Piccadilly,2
+Russell Square,King's Cross St Pancras,Piccadilly,2
+Sloane Square,South Kensington,Circle,2
+Sloane Square,South Kensington,District,2
+Sloane Square,Victoria,Circle,2
+Sloane Square,Victoria,District,2
+South Kensington,Gloucester Road,Circle,2
+South Kensington,Gloucester Road,District,2
+South Kensington,Gloucester Road,Piccadilly,2
+South Kensington,Knightsbridge,Piccadilly,3
+South Kensington,Sloane Square,Circle,2
+South Kensington,Sloane Square,District,2
+St James's Park,Victoria,Circle,2
+St James's Park,Victoria,District,2
+St James's Park,Westminster,Circle,2
+St James's Park,Westminster,District,2
+St Paul's,Bank,Central,2
+St Paul's,Chancery Lane,Central,2
+Temple,Blackfriars,Circle,2
+Temple,Blackfriars,District,2
+Temple,Embankment,Circle,2
+Temple,Embankment,District,2
+Tottenham Court Road,Goodge Street,Northern,2
+Tottenham Court Road,Holborn,Central,2
+Tottenham Court Road,Leicester Square,Northern,2
+Tottenham Court Road,Oxford Circus,Central,1
+Tower Hill,Aldgate,Circle,3
+Tower Hill,Aldgate East,District,3
+Tower Hill,Aldgate East,Hammersmith & City,3
+Tower Hill,Monument,Circle,2
+Tower Hill,Monument,District,2
+Victoria,Green Park,Victoria,2
+Victoria,Pimlico,Victoria,2
+Victoria,Sloane Square,Circle,2
+Victoria,Sloane Square,District,2
+Victoria,St James's Park,Circle,2
+Victoria,St James's Park,District,2
+Warren Street,Euston,Northern,1
+Warren Street,Euston,Victoria,1
+Warren Street,Goodge Street,Northern,2
+Warren Street,Oxford Circus,Victoria,2
+Waterloo,Embankment,Bakerloo,2
+Waterloo,Embankment,Northern,2
+Waterloo,Lambeth North,Bakerloo,2
+Waterloo,Westminster,Jubilee,2
+Westminster,Embankment,Circle,2
+Westminster,Embankment,District,2
+Westminster,Green Park,Jubilee,2
+Westminster,St James's Park,Circle,2
+Westminster,St James's Park,District,2
+Westminster,Waterloo,Jubilee,2

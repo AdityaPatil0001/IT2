@@ -1,0 +1,59 @@
+Aldgate,1172,274
+Aldgate East,1290,354
+Angel,886,66
+Baker Street,399,87
+Bank,984,274
+Barbican,895,170
+Bayswater,114,220
+Blackfriars,826,470
+Bond Street,375,275
+Borough,863,662
+Cannon Street,904,394
+Chancery Lane,775,272
+Charring Cross,604,462
+Covent Garden,680,368
+Earl's Court,88,523
+Edgware Road,202,86
+Embankment,618,522
+Elephant & Castle,826,700
+Euston,626,40
+Euston Square,657,90
+Farringdon,847,126
+Gloucester Road,169,526
+Goodge Street,627,196
+Great Portland Street,486,90
+Green Park,374,398
+High Street Kensington,115,370
+Holborn,730,278
+Hyde Park Corner,319,428
+King's Cross St Pancras,794,66
+Knightsbridge,290,454
+Lambeth North,739,702
+Lancaster Gate,254,278
+Leicester Square,628,400
+Liverpool Street,1216,276
+London Bridge,897,628
+Mansion House,826,430
+Marble Arch,308,275
+Marylebone,279,58
+Monument,1005,354
+Moorgate,983,194
+Old Street,983,130
+Oxford Circus,502,274
+Paddington,121,86
+Piccadilly Circus,522,398
+Pimlico,358,742
+Queensway,169,274
+Regent's Park,484,120
+Russell Square,730,186
+Sloane Square,297,535
+South Kensington,216,523
+St James's Park,420,535
+St Paul's,898,274
+Temple,749,536
+Tottenham Court Road,627,276
+Tower Hill,1124,354
+Victoria,358,530
+Warren Street,626,150
+Waterloo,626,606
+Westminster,489,531

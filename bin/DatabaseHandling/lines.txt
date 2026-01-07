@@ -1,0 +1,10 @@
+Bakerloo,Brown
+Jubilee,Grey
+District,Green
+Hammersmith & City,Pink
+Northern,Black
+Central,Red
+Circle,Yellow
+Metropolitan,Magenta
+Victoria,Cyan
+Piccadilly,Blue
