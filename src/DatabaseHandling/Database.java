@@ -76,13 +76,3 @@ public class Database {
     }
 
 }
-
-
-//Plan:
-//1. Create a Database class to handle database operations.
-//2. Create tables in db
-//3. Get data - add manually in text file 
-//4. Create methods to read and write data to/from db in dataloader class
-
-//5. Create methods to get data from db in other classes as needed
-

@@ -41,13 +41,13 @@ public class Journey {
     public boolean equals(Object o) { //checks if passed object is equal to it.
         if (!(o instanceof Journey)) return false;
             Journey j = (Journey) o;
-            boolean sameVia = (via == null && j.via == null) || (via != null && j.via != null && via.getName().equals(j.via.getName()));
-            return from.getName().equals(j.from.getName()) && to.getName().equals(j.to.getName()) && sameVia;
+            boolean sameVia = (this.via == null && j.via == null) || (this.via != null && j.via != null && this.via.getName().equals(j.via.getName()));
+            return this.from.getName().equals(j.from.getName()) && this.to.getName().equals(j.to.getName()) && sameVia;
         }
 
     @Override
     public String toString() { //Useful for recents panel in IT3 
-        if (via == null) return from.getName() + " → " + to.getName();
-        return from.getName() + " → " + via.getName() + " → " + to.getName();
+        if (this.via == null) return this.from.getName() + " → " + this.to.getName();
+        return this.from.getName() + " → " + this.via.getName() + " → " + this.to.getName();
     }
 }
